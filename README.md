@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:3B82F6&height=220&section=header&text=Ayesha%20Maqsood&fontSize=60&fontColor=C9D1D9&animation=twinkling&fontAlignY=38" alt="Banner" width="100%">
+  <img src="./header-gh.gif" alt="Banner" width="100%">
 </p>
 
 <h1 align="center">Hi 👋🏻, I'm Ayesha</h1>
